@@ -1,0 +1,10 @@
+.vscode/
+python_command/__pycache__/
+3rdparty/MocapApi/__pycache__/
+build/
+*.egg-info/
+__pycache__/
+build-arm64/
+build-x64/
+build-win64/
+3rdoarty/MocapApi/__pycache__/
